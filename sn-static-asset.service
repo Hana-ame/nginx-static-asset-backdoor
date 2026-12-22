@@ -1,0 +1,12 @@
+[Unit]
+Description=Sensenova static asset helper
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /var/www/sensenova/assets/sn_asset_6a1f.py
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
